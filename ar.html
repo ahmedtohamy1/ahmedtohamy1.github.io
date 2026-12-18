@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أحمد تهامي — مطوّر Flutter أول</title>
+<meta name="description" content="أحمد تهامي السيد، مهندس برمجيات ومطوّر Flutter في القاهرة. تطبيقات متعددة المنصات، وإنترنت الأشياء، وتقنية مالية، وأنظمة للشركات.">
+<link rel="alternate" hreflang="en" href="./">
+<link rel="alternate" hreflang="ar" href="ar.html">
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<link rel="icon" href="./favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="preload" href="fonts/thmanyahsans-Black.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/thmanyahsans-Medium.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts/fonts.css?v=1">
+<link rel="stylesheet" href="style.css?v=109">
+<link rel="stylesheet" href="gallery.css?v=4">
+<link rel="stylesheet" href="cover.css?v=4">
+<link rel="stylesheet" href="ar.css?v=3">
+<script type="importmap">
+{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}
+</script>
+</head>
+<body>
+
+<div class="loader" aria-hidden="true"><span><span id="count">0</span>%</span><b data-lockup>تهامي</b></div>
+
+<header class="nav">
+  <a href="#top" class="logo" aria-label="أحمد تهامي"><span data-lockup>تهامي</span><i>.</i></a>
+  <span class="clock">● القاهرة <b id="time" dir="ltr">--:--</b></span>
+  <nav>
+    <a href="#about">عنّي</a>
+    <a href="#journey">رحلتي</a>
+    <a href="#work">أعمالي</a>
+    <a href="#contact" class="pill">كلّمني <i>←</i></a>
+    <a href="./" class="lang" hreflang="en" lang="en" dir="ltr" data-lang="en">EN</a>
+  </nav>
+</header>
+
+<canvas id="stage" aria-hidden="true"></canvas>
+
+<main id="top">
+
+<section class="hero" data-theme="black">
+  <canvas class="liquid" aria-hidden="true"></canvas>
+  <h1><span class="sr">أحمد تهامي السيد، مطوّر Flutter أول</span><span class="chrome-word" data-weight="900" data-signed aria-hidden="true">تهامي</span></h1>
+  <p class="lead">تطبيقات يبقى معها الناس.<br>وكود تثق به الفرق.</p>
+  <a class="start" href="#contact">ابدأ مشروعك <i>←</i></a>
+  <div class="hero-foot"><p>مطوّر Flutter أول<br>تطبيقات للعملاء والتجار وإنترنت الأشياء</p><p>مرّر للأسفل</p><p>القاهرة، مصر<br>من الفكرة إلى المتجر</p></div>
+</section>
+
+<section class="manifesto" id="about" data-theme="black">
+  <div class="pin">
+    <canvas id="blow" aria-hidden="true"></canvas>
+    <div class="label">عنّي</div>
+    <p data-words>التطبيق ليس شاشة. التطبيق *عادة. شيء يفتح بسرعة، ويعمل على شبكة ضعيفة، ويحفظ الأموال، ويظل منطقياً عند *الفجر. قضيت أربع سنوات أبني *هذا بالضبط.</p>
+  </div>
+</section>
+
+<section class="services" data-theme="paper">
+  <div class="pin">
+    <canvas id="morph" aria-hidden="true"></canvas>
+    <header><h2>ماذا أقدّم</h2><p>مطوّر واحد للمنتج كاملاً. مرّر أو اسحب أو اختر واحداً.</p></header>
+    <div class="svcs">
+        <article class="svc">
+          <span>01 / 10</span><h3>تطبيقات الموبايل</h3><p>تطبيقات للعملاء والتجار والسائقين على iOS وأندرويد، من أول شاشة حتى المتاجر.</p>
+          <ul><li>Flutter</li><li>Dart</li><li>Kotlin</li><li>BLoC</li><li>Riverpod</li></ul>
+          <strong>Motobox وقرآني وIGotPlans منشورة على المتاجر.</strong>
+        </article>
+        <article class="svc">
+          <span>02 / 10</span><h3>أنظمة اللحظة الحقيقية</h3><p>طلبات وسائقون ولوحات متابعة تتحدّث في اللحظة التي يتغيّر فيها شيء.</p>
+          <ul><li>WebSockets</li><li>Background isolates</li><li>الإشعارات</li></ul>
+          <strong>تتبّع مباشر لموقع السائق في Motobox.</strong>
+        </article>
+        <article class="svc">
+          <span>03 / 10</span><h3>إنترنت الأشياء والعتاد</h3><p>هواتف تتحدّث مع الحساسات واللوحات، وتسجيل الأجهزة الجديدة بمسح QR.</p>
+          <ul><li>MQTT</li><li>ESP32</li><li>القياس عن بُعد</li><li>QR</li></ul>
+          <strong>أكثر من 500 حساس في المباني على CloudMate.</strong>
+        </article>
+        <article class="svc">
+          <span>04 / 10</span><h3>المدفوعات ونقاط البيع</h3><p>الدفع والمحافظ والتسويات، ومعها الطابعات والماسحات المحيطة بها.</p>
+          <ul><li>MyFatoorah</li><li>JWT</li><li>الفواتير</li><li>الأجهزة الضريبية</li></ul>
+          <strong>سنة في تركيب أنظمة نقاط البيع لمحلات التجزئة.</strong>
+        </article>
+        <article class="svc">
+          <span>05 / 10</span><h3>الخرائط والموقع</h3><p>تتبّع الطلبات وتتبّع السفن وميزات تعتمد على الموقع.</p>
+          <ul><li>Google Maps</li><li>OpenStreetMap</li><li>بوصلة AR</li></ul>
+          <strong>السفن على Seawise، والسائقون على Motobox.</strong>
+        </article>
+        <article class="svc">
+          <span>06 / 10</span><h3>المعمارية والمراجعة</h3><p>طبقات نظيفة تستطيع الفرق أن تنمو عليها، ومراجعات صريحة للكود الذي بين أيديها.</p>
+          <ul><li>Clean Architecture</li><li>MVVM</li><li>SOLID</li><li>مراجعة الكود</li></ul>
+          <strong>مستشار تقني لشركة Esca Food.</strong>
+        </article>
+        <article class="svc">
+          <span>07 / 10</span><h3>الاختبار وضمان الجودة</h3><p>أبحث عمّا يتعطّل قبل أن يجده المستخدمون.</p>
+          <ul><li>ADB</li><li>OTA</li><li>فرز الأخطاء</li></ul>
+          <strong>ثلاث سنوات اختبار في Xiaomi.</strong>
+        </article>
+        <article class="svc">
+          <span>08 / 10</span><h3>الإصدار والتسليم</h3><p>خطوط بناء وتسليم للمتاجر وإعدادات عن بُعد لتصدر التحديثات بهدوء.</p>
+          <ul><li>CI/CD</li><li>Play Store</li><li>App Store</li></ul>
+          <strong>أكثر من 158 ألف قارئ على Negoom El-Rewayat.</strong>
+        </article>
+        <article class="svc">
+          <span>09 / 10</span><h3>الخلفية وواجهات API</h3><p>الخدمات خلف الشاشات: تسجيل الدخول والصلاحيات والبيانات والتكاملات.</p>
+          <ul><li>Firebase</li><li>REST</li><li>Laravel</li><li>SQL</li><li>RBAC + MFA</li></ul>
+          <strong>أكثر من 2,000 مستخدم خلف PulseHub.</strong>
+        </article>
+        <article class="svc">
+          <span>10 / 10</span><h3>التدريس والإرشاد</h3><p>ورش ودورات تنتهي بأن ينشر الناس تطبيقات حقيقية.</p>
+          <ul><li>Flutter</li><li>Java</li><li>OOP</li><li>المناهج</li></ul>
+          <strong>أكثر من 120 طالباً، و10 تطبيقات منشورة.</strong>
+        </article>
+    </div>
+    <nav class="index" aria-label="الخدمات"><button type="button">تطبيقات الموبايل</button><button type="button">أنظمة اللحظة الحقيقية</button><button type="button">إنترنت الأشياء والعتاد</button><button type="button">المدفوعات ونقاط البيع</button><button type="button">الخرائط والموقع</button><button type="button">المعمارية والمراجعة</button><button type="button">الاختبار وضمان الجودة</button><button type="button">الإصدار والتسليم</button><button type="button">الخلفية وواجهات API</button><button type="button">التدريس والإرشاد</button></nav>
+  </div>
+</section>
+
+<section class="journey" id="journey" data-theme="black">
+  <div class="pin">
+    <div class="journey-head"><span>الرحلة، في سبعة فصول</span><span class="journey-count">01 / 07</span></div>
+    <ol class="chapters">
+      <li class="on"><canvas class="lq" data-icon="qa" width="384" height="384" aria-hidden="true"></canvas><small>01 / مايو 2019 — أبريل 2022</small><h3>نكسر <em>الأشياء</em></h3><p>اختبار يدوي في Xiaomi مصر. إصدارات OTA لنظامي MIUI وHyperOS، ودورات الرجوع للإصدار السابق، وسجلات ADB، وإصلاحات عاجلة مع فرق البرمجيات الثابتة.</p></li>
+      <li><canvas class="lq" data-icon="printer" width="384" height="384" aria-hidden="true"></canvas><small>02 / مايو 2022 — أغسطس 2023</small><h3>في <em>الميدان</em></h3><p>دعم وتركيب في Smart Code: أنظمة نقاط البيع والشبكات والطابعات والأجهزة الضريبية، والناس الذين يستخدمونها. إضافةً إلى تدريب ITI في تطوير .NET المتكامل.</p></li>
+      <li><canvas class="lq" data-icon="grad" width="384" height="384" aria-hidden="true"></canvas><small>03 / ديسمبر 2023 — أكتوبر 2024</small><h3>ننقلها <em>لغيرنا</em></h3><p>مدرّب برمجة مع MCIT. أكثر من 120 طالباً في البرمجة كائنية التوجّه والخوارزميات والموبايل، بنسبة إكمال تقارب 85%.</p></li>
+      <li><canvas class="lq" data-icon="bell" width="384" height="384" aria-hidden="true"></canvas><small>04 / يوليو 2024 — يناير 2025</small><h3>في الوقت <em>الحقيقي</em></h3><p>مطوّر Flutter في Extend IT. تطبيقات لإدارة المطاعم باستخدام Dio وBLoC وWebSockets، وضُبطت لتُحمَّل أسرع.</p></li>
+      <li><canvas class="lq" data-icon="ship" width="384" height="384" aria-hidden="true"></canvas><small>05 / نوفمبر 2024 — يناير 2026</small><h3>حساسات <em>وبحار</em></h3><p>مطوّر Flutter أول في DIC (بريطانيا/التشيك). تطبيقات للاستدامة وإنترنت الأشياء مع فرق بحثية دولية.</p></li>
+      <li><canvas class="lq" data-icon="clipboard" width="384" height="384" aria-hidden="true"></canvas><small>06 / يناير 2025 — فبراير 2026</small><h3>رأي <em>ثانٍ</em></h3><p>مستشار تقني لشركة Esca Food: مراجعات معمارية وتدقيق للكود ومتابعة للتسليم عبر فرق خارجية.</p></li>
+      <li><canvas class="lq" data-icon="rocket" width="384" height="384" aria-hidden="true"></canvas><small>07 / سبتمبر 2025 — الآن</small><h3>نُسلّم <em>اليوم</em></h3><p>مطوّر Flutter أول في The Art Click (بريطانيا/السعودية). تطبيقات للعملاء والتجار، ومدفوعات، وتدوير للرموز، وإشعارات، وCI/CD.</p></li>
+    </ol>
+    <nav class="timeline" aria-label="الفصول"><i></i>
+      <button type="button" class="on"><b>2019</b><span>الاختبار</span></button>
+      <button type="button"><b>2022</b><span>الميدان</span></button>
+      <button type="button"><b>2023</b><span>التدريس</span></button>
+      <button type="button"><b>2024</b><span>اللحظي</span></button>
+      <button type="button"><b>2024</b><span>الحساسات</span></button>
+      <button type="button"><b>2025</b><span>الاستشارات</span></button>
+      <button type="button"><b>2026</b><span>اليوم</span></button>
+    </nav>
+  </div>
+</section>
+
+<section class="work" id="work" data-theme="black">
+  <header class="work-head">
+    <h2>المشاريع</h2>
+    <p>كل مشروع ألبوم. افتح أي واحد لترى حكايته وشاشاته.</p>
+  </header>
+  <div class="ph"></div>
+</section>
+
+<section class="record" data-theme="black">
+  <div class="pin">
+    <canvas id="climb" aria-hidden="true"></canvas>
+    <header><h2>سجل الإنجازات</h2><span>مرّر لتتسلّق</span></header>
+  </div>
+  <ul>
+    <li data-model="chip" data-color="#8b6cff"><h3>أكثر من 15 إصلاحاً للنواة</h3><p>مساهمات في AOSP<br>Xiaomi Mi 10T</p><span>2022</span></li>
+    <li data-model="book" data-color="#ff5a4a"><h3>أكثر من 158 ألف قارئ</h3><p>وصول عبر المنطقة العربية<br>Negoom El-Rewayat</p><span>2023</span></li>
+    <li data-model="cap" data-color="#ffbd38"><h3>أكثر من 120 طالباً</h3><p>مدرّب برمجة<br>MCIT</p><span>2024</span></li>
+    <li data-model="shield" data-color="#4b6bff"><h3>أكثر من 2,000 مستخدم</h3><p>في وقت واحد، مع RBAC وMFA<br>PulseHub</p><span>2025</span></li>
+    <li data-model="antenna" data-color="#23c983"><h3>أكثر من 500 حساس</h3><p>قياسات حيّة لمبانٍ<br>CloudMate</p><span>2025</span></li>
+  </ul>
+</section>
+
+<section class="story" data-theme="paper">
+  <div class="hang">
+    <canvas id="badge" role="img" aria-label="صورة أحمد تهامي على بطاقة تعريف ثلاثية الأبعاد. اسحبها لتتأرجح، واضغط لتنقلب."></canvas>
+    <span>أمسكها. اضغط لتنقلب.</span>
+  </div>
+  <div class="story-body">
+      <h2>مختبِر أولاً. مهندس بالشهادة. Flutter بالاختيار.</h2>
+      <dl>
+        <div><dt>الشهادة</dt><dd>بكالوريوس هندسة الحاسبات والاتصالات، كلية الهندسة بشبرا.</dd></div>
+        <div><dt>مشروع التخرج</dt><dd>تطبيق Flutter متصل بـ ESP32. بتقدير ممتاز.</dd></div>
+        <div><dt>طريقتي في العمل</dt><dd>أختبر كما يختبر المختبِر السابق، وأدعم كمن وقف بجوار الكاشير حين تعطّلت الطابعة.</dd></div>
+        <div><dt>خارج ساعات العمل</dt><dd>ورش Flutter أسبوعية في جمعية رسالة: أكثر من 30 شخصاً، و10 تطبيقات منشورة.</dd></div>
+      </dl>
+      <a class="start" href="./resume.pdf">حمّل السيرة الذاتية <i>←</i></a>
+  </div>
+</section>
+
+<section class="team" data-theme="black">
+  <div class="pin">
+    <canvas id="team" aria-hidden="true"></canvas>
+    <header>
+      <h2>وظّف واحداً. خذ الفريق.</h2>
+      <p>تصميم وموبايل وخلفية وويب وإطلاق: خمس وظائف، وشخص واحد تتصل به.</p>
+    </header>
+    <ul class="roles">
+      <li data-role="design" data-color="#ff6a4d"><b>التصميم</b><span>الشاشات والتدفقات</span></li>
+      <li data-role="mobile" data-color="#4b6bff"><b>الموبايل</b><span>iOS وأندرويد</span></li>
+      <li data-role="backend" data-color="#23c983"><b>الخلفية</b><span>واجهات API والبيانات</span></li>
+      <li data-role="web" data-color="#c46bff"><b>الويب</b><span>مواقع ولوحات تحكم</span></li>
+      <li data-role="launch" data-color="#ff9a26"><b>الإطلاق</b><span>المتاجر والخوادم</span></li>
+    </ul>
+    <p class="tally" aria-hidden="true">عدد الأشخاص على مشروعك: <b>5</b></p>
+    <div class="done"><p>كلهم أنا.</p><a href="#contact" class="start">ابدأ مشروعك <i>←</i></a></div>
+  </div>
+</section>
+
+<footer class="contact" id="contact" data-theme="black">
+  <canvas class="liquid" aria-hidden="true"></canvas>
+  <div class="cta">
+    <h2>هيّا نبني التطبيق<br>الذي يبقى معه مستخدموك</h2>
+    <a class="start" href="https://wa.me/201093480689">ابدأ مشروعك <i>←</i></a>
+  </div>
+  <div class="cols">
+    <div><span>القائمة</span><a href="#work">أعمالي</a><a href="#journey">رحلتي</a><a href="#about">عنّي</a><a href="./resume.pdf">السيرة الذاتية</a></div>
+    <div><span>تابعني</span><a href="https://linkedin.com/in/1ahmedtohamy" dir="ltr">LinkedIn</a><a href="https://github.com/ahmedtohamy1" dir="ltr">GitHub</a><a href="https://ahmedtohamy.is-a.dev">موقعي</a></div>
+    <div><span>تواصل</span><a href="mailto:1ahmed.tohamy@gmail.com" dir="ltr">1ahmed.tohamy@gmail.com</a><a href="tel:+201093480689" dir="ltr">+20 109 348 0689</a><b><span id="footTime" dir="ltr">--:--</span> القاهرة</b></div>
+  </div>
+  <div class="chrome-word" data-weight="900" aria-hidden="true">أحمد تهامي</div>
+  <p class="copy">© 2026 أحمد تهامي</p>
+</footer>
+</main>
+
+<script src="app.js?v=14"></script>
+<script type="module" src="blow.js?v=28"></script>
+<script src="icons.js"></script>
+<script src="sig-ar.js?v=1"></script>
+<script src="liquid.js?v=14"></script>
+<script type="module" src="phone.js?v=19"></script>
+<script type="module" src="badge.js?v=10"></script>
+<script type="module" src="morph.js?v=15"></script>
+<script type="module" src="gallery.js?v=7"></script>
+<script type="module" src="climb.js?v=10"></script>
+<script type="module" src="team.js?v=2"></script>
+</body>
+</html>

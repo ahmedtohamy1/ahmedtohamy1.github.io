@@ -1,0 +1,6 @@
+/* Thmanyah Sans: the face of the Arabic site */
+@font-face{font-family:"Thmanyah Sans";font-weight:300;font-display:swap;src:url(thmanyahsans-Light.woff2) format("woff2")}
+@font-face{font-family:"Thmanyah Sans";font-weight:400;font-display:swap;src:url(thmanyahsans-Regular.woff2) format("woff2")}
+@font-face{font-family:"Thmanyah Sans";font-weight:500;font-display:swap;src:url(thmanyahsans-Medium.woff2) format("woff2")}
+@font-face{font-family:"Thmanyah Sans";font-weight:600 700;font-display:swap;src:url(thmanyahsans-Bold.woff2) format("woff2")}
+@font-face{font-family:"Thmanyah Sans";font-weight:800 900;font-display:swap;src:url(thmanyahsans-Black.woff2) format("woff2")}

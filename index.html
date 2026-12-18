@@ -1,34 +1,234 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Ahmed Tohamy - Senior Flutter Developer</title>
-    <meta name="description" content="Senior Flutter Developer with 4+ years of experience building enterprise cross-platform applications. Specializing in Clean Architecture, BLoC, and scalable mobile solutions." />
-    <meta name="author" content="Ahmed Tohamy" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Cairo:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<head>
+<meta charset="utf-8">
+<script>
+// first visit from an Arabic browser lands on the Arabic site; choosing a language with the switch is remembered
+(function(){try{var l=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];
+if(!localStorage.getItem('lang')&&/^ar/i.test(l[0]||'')&&!/[?&]lang=en/.test(location.search))location.replace('ar.html'+location.hash)}catch(e){}})();
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ahmed Tohamy — Senior Flutter Developer</title>
+<meta name="description" content="Ahmed Tohamy Elsayed, Software Engineer and Flutter Developer in Cairo. Cross-platform apps, IoT, fintech and enterprise systems.">
+<link rel="alternate" hreflang="ar" href="ar.html">
+<link rel="alternate" hreflang="en" href="./">
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<link rel="icon" href="./favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=109">
+<link rel="stylesheet" href="gallery.css?v=4">
+<link rel="stylesheet" href="cover.css?v=4">
+<script type="importmap">
+{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}
+</script>
+</head>
+<body>
 
-    <meta property="og:title" content="Ahmed Tohamy - Senior Flutter Developer" />
-    <meta property="og:description" content="Senior Flutter Developer with 4+ years of experience building enterprise applications" />
-    <meta property="og:type" content="website" />
-    <meta property="og:image" content="/headerAT.png" />
+<div class="loader" aria-hidden="true"><span><span id="count">0</span>%</span><b data-lockup>TOHAMY</b></div>
 
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Ahmed Tohamy - Senior Flutter Developer" />
-    <meta name="twitter:image" content="/headerAT.png" />
+<header class="nav">
+  <a href="#top" class="logo" aria-label="Ahmed Tohamy"><span data-lockup>TOHAMY</span><i>.</i></a>
+  <span class="clock">● CAIRO <b id="time">--:--</b></span>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#journey">Journey</a>
+    <a href="#work">Work</a>
+    <a href="#contact" class="pill">Say hi <i>→</i></a>
+    <a href="ar.html" class="lang" hreflang="ar" lang="ar" data-lang="ar">عربي</a>
+  </nav>
+</header>
 
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
-    <link rel="icon" href="/favicon.ico" />
-    <link rel="manifest" href="/site.webmanifest" />
-    <script type="module" crossorigin src="/assets/index-CkfznAzc.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-CWIXtUZx.css">
-  </head>
+<canvas id="stage" aria-hidden="true"></canvas>
 
-  <body>
-    <div id="root"></div>
-  </body>
+<main id="top">
+
+<section class="hero" data-theme="black">
+  <canvas class="liquid" aria-hidden="true"></canvas>
+  <h1><span class="sr">Ahmed Tohamy Elsayed, Senior Flutter Developer</span><span class="chrome-word" data-weight="800" data-signed aria-hidden="true">TOHAMY</span></h1>
+  <p class="lead">Apps people keep.<br>Code teams trust.</p>
+  <a class="start" href="#contact">Start a project <i>→</i></a>
+  <div class="hero-foot"><p>Senior Flutter developer<br>Customer, merchant and IoT apps</p><p>Scroll</p><p>Cairo, Egypt<br>From idea to store</p></div>
+</section>
+
+<section class="manifesto" id="about" data-theme="black">
+  <div class="pin">
+    <canvas id="blow" aria-hidden="true"></canvas>
+    <div class="label">About</div>
+    <p data-words>An app is not a screen. An app is a *habit. Something that opens fast, works on a weak network, keeps money safe and still makes sense at *midnight. I have spent four years building exactly *that.</p>
+  </div>
+</section>
+
+<section class="services" data-theme="paper">
+  <div class="pin">
+    <canvas id="morph" aria-hidden="true"></canvas>
+    <header><h2>What I do</h2><p>One developer for the whole product. Scroll, drag, or pick one.</p></header>
+    <div class="svcs">
+        <article class="svc">
+          <span>01 / 10</span><h3>Mobile apps</h3><p>Customer, merchant and driver apps for iOS and Android, from the first screen to the stores.</p>
+          <ul><li>Flutter</li><li>Dart</li><li>Kotlin</li><li>BLoC</li><li>Riverpod</li></ul>
+          <strong>Motobox, Qurani and IGotPlans are live on the stores.</strong>
+        </article>
+        <article class="svc">
+          <span>02 / 10</span><h3>Real-time systems</h3><p>Orders, drivers and dashboards that update the moment something changes.</p>
+          <ul><li>WebSockets</li><li>Background isolates</li><li>Push</li></ul>
+          <strong>Live driver location in Motobox.</strong>
+        </article>
+        <article class="svc">
+          <span>03 / 10</span><h3>IoT and hardware</h3><p>Phones talking to sensors and boards, with QR onboarding for new devices.</p>
+          <ul><li>MQTT</li><li>ESP32</li><li>Telemetry</li><li>QR</li></ul>
+          <strong>500+ building sensors on CloudMate.</strong>
+        </article>
+        <article class="svc">
+          <span>04 / 10</span><h3>Payments and POS</h3><p>Checkout, wallets and reconciliation, plus the printers and scanners around them.</p>
+          <ul><li>MyFatoorah</li><li>JWT</li><li>Invoices</li><li>Fiscal devices</li></ul>
+          <strong>A year deploying POS systems for retail.</strong>
+        </article>
+        <article class="svc">
+          <span>05 / 10</span><h3>Maps and location</h3><p>Order tracking, vessel tracking and location-aware features.</p>
+          <ul><li>Google Maps</li><li>OpenStreetMap</li><li>AR compass</li></ul>
+          <strong>Vessels on Seawise, riders on Motobox.</strong>
+        </article>
+        <article class="svc">
+          <span>06 / 10</span><h3>Architecture and audits</h3><p>Clean layers that teams can grow, and honest reviews of code they already have.</p>
+          <ul><li>Clean Architecture</li><li>MVVM</li><li>SOLID</li><li>Code review</li></ul>
+          <strong>Technical consultant for Esca Food.</strong>
+        </article>
+        <article class="svc">
+          <span>07 / 10</span><h3>Testing and QA</h3><p>I look for what breaks before your users do.</p>
+          <ul><li>ADB</li><li>OTA</li><li>Bug triage</li></ul>
+          <strong>Three years testing at Xiaomi.</strong>
+        </article>
+        <article class="svc">
+          <span>08 / 10</span><h3>Release and delivery</h3><p>Pipelines, store submissions and remote config so updates ship calmly.</p>
+          <ul><li>CI/CD</li><li>Play Store</li><li>App Store</li></ul>
+          <strong>158K+ readers on Negoom El-Rewayat.</strong>
+        </article>
+        <article class="svc">
+          <span>09 / 10</span><h3>Backend and APIs</h3><p>The services behind the screens: auth, roles, data and integrations.</p>
+          <ul><li>Firebase</li><li>REST</li><li>Laravel</li><li>SQL</li><li>RBAC + MFA</li></ul>
+          <strong>2,000+ users behind PulseHub.</strong>
+        </article>
+        <article class="svc">
+          <span>10 / 10</span><h3>Teaching and mentoring</h3><p>Workshops and courses that end with people publishing real apps.</p>
+          <ul><li>Flutter</li><li>Java</li><li>OOP</li><li>Curriculum</li></ul>
+          <strong>120+ students taught, 10 apps published.</strong>
+        </article>
+    </div>
+    <nav class="index" aria-label="Services"><button type="button">Mobile apps</button><button type="button">Real-time systems</button><button type="button">IoT and hardware</button><button type="button">Payments and POS</button><button type="button">Maps and location</button><button type="button">Architecture and audits</button><button type="button">Testing and QA</button><button type="button">Release and delivery</button><button type="button">Backend and APIs</button><button type="button">Teaching and mentoring</button></nav>
+  </div>
+</section>
+
+<section class="journey" id="journey" data-theme="black">
+  <div class="pin">
+    <div class="journey-head"><span>Journey, in seven chapters</span><span class="journey-count">01 / 07</span></div>
+    <ol class="chapters">
+      <li class="on"><canvas class="lq" data-icon="qa" width="384" height="384" aria-hidden="true"></canvas><small>01 / MAY 2019 — APR 2022</small><h3>BREAKING <em>things</em></h3><p>Manual QA at Xiaomi Egypt. MIUI and HyperOS OTA releases, rollback cycles, ADB logs, hotfixes with firmware teams.</p></li>
+      <li><canvas class="lq" data-icon="printer" width="384" height="384" aria-hidden="true"></canvas><small>02 / MAY 2022 — AUG 2023</small><h3>IN THE <em>field</em></h3><p>Support and deployment at Smart Code: POS systems, networks, printers, fiscal devices and the people using them. Plus ITI full-stack .NET training.</p></li>
+      <li><canvas class="lq" data-icon="grad" width="384" height="384" aria-hidden="true"></canvas><small>03 / DEC 2023 — OCT 2024</small><h3>PASSING IT <em>on</em></h3><p>Programming instructor with MCIT. 120+ students in OOP, algorithms and mobile, with about 85% completion.</p></li>
+      <li><canvas class="lq" data-icon="bell" width="384" height="384" aria-hidden="true"></canvas><small>04 / JUL 2024 — JAN 2025</small><h3>REAL <em>time</em></h3><p>Flutter developer at Extend IT. Restaurant management apps with Dio, BLoC and WebSockets, tuned to load faster.</p></li>
+      <li><canvas class="lq" data-icon="ship" width="384" height="384" aria-hidden="true"></canvas><small>05 / NOV 2024 — JAN 2026</small><h3>SENSORS <em>&amp; seas</em></h3><p>Senior Flutter developer at DIC (UK/CZ). Sustainability and IoT apps with international research teams.</p></li>
+      <li><canvas class="lq" data-icon="clipboard" width="384" height="384" aria-hidden="true"></canvas><small>06 / JAN 2025 — FEB 2026</small><h3>SECOND <em>opinion</em></h3><p>Technical consultant for Esca Food: architecture reviews, code audits and delivery oversight across external teams.</p></li>
+      <li><canvas class="lq" data-icon="rocket" width="384" height="384" aria-hidden="true"></canvas><small>07 / SEP 2025 — NOW</small><h3>SHIPPING <em>today</em></h3><p>Senior Flutter developer at The Art Click (UK/KSA). Customer and merchant apps, payments, token rotation, push, CI/CD.</p></li>
+    </ol>
+    <nav class="timeline" aria-label="Chapters"><i></i>
+      <button type="button" class="on"><b>2019</b><span>QA</span></button>
+      <button type="button"><b>2022</b><span>Field</span></button>
+      <button type="button"><b>2023</b><span>Teaching</span></button>
+      <button type="button"><b>2024</b><span>Real time</span></button>
+      <button type="button"><b>2024</b><span>Sensors</span></button>
+      <button type="button"><b>2025</b><span>Consulting</span></button>
+      <button type="button"><b>2026</b><span>Today</span></button>
+    </nav>
+  </div>
+</section>
+
+<section class="work" id="work" data-theme="black">
+  <header class="work-head">
+    <h2>Projects</h2>
+    <p>Every project is an album. Open one for its story and screens.</p>
+  </header>
+  <div class="ph"></div>
+</section>
+
+<section class="record" data-theme="black">
+  <div class="pin">
+    <canvas id="climb" aria-hidden="true"></canvas>
+    <header><h2>Track record</h2><span>Scroll to climb</span></header>
+  </div>
+  <ul>
+    <li data-model="chip" data-color="#8b6cff"><h3>15+ kernel fixes</h3><p>AOSP contributions<br>Xiaomi Mi 10T</p><span>2022</span></li>
+    <li data-model="book" data-color="#ff5a4a"><h3>158K+ readers</h3><p>Reach across MENA<br>Negoom El-Rewayat</p><span>2023</span></li>
+    <li data-model="cap" data-color="#ffbd38"><h3>120+ students</h3><p>Programming instructor<br>MCIT</p><span>2024</span></li>
+    <li data-model="shield" data-color="#4b6bff"><h3>2,000+ users</h3><p>Concurrent, with RBAC and MFA<br>PulseHub</p><span>2025</span></li>
+    <li data-model="antenna" data-color="#23c983"><h3>500+ sensors</h3><p>Live building telemetry<br>CloudMate</p><span>2025</span></li>
+  </ul>
+</section>
+
+<section class="story" data-theme="paper">
+  <div class="hang">
+    <canvas id="badge" role="img" aria-label="Ahmed Tohamy’s photo on a 3D ID badge. Drag to swing it, tap to flip it."></canvas>
+    <span>Grab it. Tap to flip.</span>
+  </div>
+  <div class="story-body">
+      <h2>Tester first. Engineer by degree. Flutter by choice.</h2>
+      <dl>
+        <div><dt>Degree</dt><dd>B.Eng. in Computer and Communications, Shoubra Faculty of Engineering.</dd></div>
+        <div><dt>Graduation project</dt><dd>Flutter wired to an ESP32. Rated Excellent.</dd></div>
+        <div><dt>How I work</dt><dd>I test like a former tester and support like someone who has stood next to the cashier when the printer died.</dd></div>
+        <div><dt>Off the clock</dt><dd>Weekly Flutter workshops at Resala: 30+ people, 10 apps published.</dd></div>
+      </dl>
+      <a class="start" href="./resume.pdf">Download CV <i>→</i></a>
+  </div>
+</section>
+
+<section class="team" data-theme="black">
+  <div class="pin">
+    <canvas id="team" aria-hidden="true"></canvas>
+    <header>
+      <h2>Hire one. Get the team.</h2>
+      <p>Design, mobile, backend, web and launch: five jobs, and one person to call.</p>
+    </header>
+    <ul class="roles">
+      <li data-role="design" data-color="#ff6a4d"><b>Design</b><span>screens and flows</span></li>
+      <li data-role="mobile" data-color="#4b6bff"><b>Mobile</b><span>iOS and Android</span></li>
+      <li data-role="backend" data-color="#23c983"><b>Backend</b><span>APIs and data</span></li>
+      <li data-role="web" data-color="#c46bff"><b>Web</b><span>sites and dashboards</span></li>
+      <li data-role="launch" data-color="#ff9a26"><b>Launch</b><span>stores and servers</span></li>
+    </ul>
+    <p class="tally" aria-hidden="true">People on your project: <b>5</b></p>
+    <div class="done"><p>All of them are me.</p><a href="#contact" class="start">Start your project <i>→</i></a></div>
+  </div>
+</section>
+
+<footer class="contact" id="contact" data-theme="black">
+  <canvas class="liquid" aria-hidden="true"></canvas>
+  <div class="cta">
+    <h2>Let’s build the app<br>your users keep</h2>
+    <a class="start" href="https://wa.me/201093480689">Start a project <i>→</i></a>
+  </div>
+  <div class="cols">
+    <div><span>Menu</span><a href="#work">Work</a><a href="#journey">Journey</a><a href="#about">About</a><a href="./resume.pdf">Résumé</a></div>
+    <div><span>Follow</span><a href="https://linkedin.com/in/1ahmedtohamy">LinkedIn</a><a href="https://github.com/ahmedtohamy1">GitHub</a><a href="https://ahmedtohamy.is-a.dev">Website</a></div>
+    <div><span>Contact</span><a href="mailto:1ahmed.tohamy@gmail.com">1ahmed.tohamy@gmail.com</a><a href="tel:+201093480689">+20 109 348 0689</a><b><span id="footTime">--:--</span> Cairo</b></div>
+  </div>
+  <div class="chrome-word" aria-hidden="true">AHMED TOHAMY</div>
+  <p class="copy">© 2026 Ahmed Tohamy</p>
+</footer>
+</main>
+
+<script src="app.js?v=14"></script>
+<script type="module" src="blow.js?v=28"></script>
+<script src="icons.js"></script>
+<script src="sig.js?v=28"></script>
+<script src="liquid.js?v=14"></script>
+<script type="module" src="phone.js?v=19"></script>
+<script type="module" src="badge.js?v=10"></script>
+<script type="module" src="morph.js?v=15"></script>
+<script type="module" src="gallery.js?v=7"></script>
+<script type="module" src="climb.js?v=10"></script>
+<script type="module" src="team.js?v=2"></script>
+</body>
 </html>
